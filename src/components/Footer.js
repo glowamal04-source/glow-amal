@@ -20,12 +20,12 @@ function Footer() {
 
       <div className="footer-marquee-line">
         <div>
-          <span>Gloow by Amal</span>
+          <span>MAVÉLIA</span>
           <span>Natural beauty</span>
           <span>Hammam rituals</span>
           <span>Livraison partout au Maroc</span>
           <span>Glow . Care . Confidence</span>
-          <span>Gloow by Amal</span>
+          <span>MAVÉLIA</span>
           <span>Natural beauty</span>
         </div>
       </div>
@@ -35,7 +35,7 @@ function Footer() {
           <div className="footer-brand-block">
             <p className="footer-eyebrow">Natural beauty & glow care</p>
 
-            <h2 className="footer-title">Gloow by Amal</h2>
+            <h2 className="footer-title">MAVÉLIA</h2>
 
             <p className="footer-text">
               Un univers doux, féminin et raffiné autour des soins naturels,
@@ -106,9 +106,9 @@ function Footer() {
 
         <div className="footer-bottom pro-footer-bottom">
           <p>
-            © 2026 Gloow by{' '}
+            © 2026{' '}
             <Link to="/admin-login" className="hidden-admin-link">
-              Amal
+              MAVÉLIA
             </Link>
             . All rights reserved.
           </p>

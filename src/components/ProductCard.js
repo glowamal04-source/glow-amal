@@ -24,7 +24,7 @@ function ProductCard({ product }) {
       </Link>
 
       <div className="sahar-product-info">
-        <p className="sahar-product-brand">{isPack ? 'Pack Glow by Amal' : 'Gloow by Amal'}</p>
+        <p className="sahar-product-brand">{isPack ? 'Pack MAVÉLIA' : 'MAVÉLIA'}</p>
         <h3>{product.title}</h3>
 
         <div className="sahar-price-row">
