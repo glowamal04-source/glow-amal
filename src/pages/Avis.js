@@ -33,11 +33,11 @@ function Avis() {
       <div className="avis-marquee avis-marquee-top">
         <div>
           <span>✨AVIS CLIENTS✨</span>
-          <span>GLOW BY AMAL</span>
+          <span>MAVÉLIA</span>
           <span>EXPÉRIENCE PREMIUM</span>
           <span>CLIENTS SATISFAITS</span>
           <span>✨AVIS CLIENTS✨</span>
-          <span>GLOW BY AMAL</span>
+          <span>MAVÉLIA</span>
         </div>
       </div>
 
@@ -47,7 +47,7 @@ function Avis() {
           <h1>Ce que nos clientes disent</h1>
           <p>
             Des retours vrais, spontanés et remplis d’amour sur les produits
-            Gloow by Amal.
+            MAVÉLIA.
           </p>
         </div>
 

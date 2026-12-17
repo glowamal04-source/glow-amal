@@ -53,7 +53,7 @@ function Products({ typeFilter = 'all' }) {
     ? 'Des routines complètes, élégantes et pensées pour un glow harmonieux.'
     : isProductsPage
       ? 'Une sélection douce, féminine et raffinée pour votre routine glow.'
-      : 'Tous les produits et packs Glow by Amal réunis dans un seul espace.';
+      : 'Tous les produits et packs MAVÉLIA réunis dans un seul espace.';
   const placeholder = isPacksPage
     ? 'Rechercher un pack...'
     : isProductsPage

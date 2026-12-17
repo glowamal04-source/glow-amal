@@ -18,8 +18,8 @@ function Header({ cartCount = 0 }) {
 
       <div className="container header-inner">
         <Link to="/" className="brand-logo-wrap">
-  {settings ? <img src={logoImage} alt="Glow by Amal" className="brand-logo-img" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = logo; }} /> : <span className="brand-logo-img storefront-logo-placeholder" aria-hidden="true" />}
-  <span className="brand-logo-name">Gloow by Amal</span>
+  {settings ? <img src={logoImage} alt="MAVÉLIA" className="brand-logo-img" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = logo; }} /> : <span className="brand-logo-img storefront-logo-placeholder" aria-hidden="true" />}
+  <span className="brand-logo-name">MAVÉLIA</span>
 </Link>
 
         <nav className="main-nav">

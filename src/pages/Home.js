@@ -39,7 +39,7 @@ const glowFaqs = [
     answer: 'Oui, les packs permettent de profiter de meilleurs prix et d’une routine complète.'
   },
   {
-    question: 'Pourquoi choisir Glow by Amal ?',
+    question: 'Pourquoi choisir MAVÉLIA ?',
     answer: 'Parce que chaque détail offre une expérience féminine, raffinée et inspirée des rituels beauté marocains.'
   }
 ];
@@ -95,7 +95,7 @@ function Home() {
   return (
     <>
       <section className="home-hero-only">
-        <img src={settings.heroImage || heroImage} alt="Gloow by Amal" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = heroImage; }} />
+        <img src={settings.heroImage || heroImage} alt="MAVÉLIA" onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = heroImage; }} />
       </section>
 
       {settings.essentialPackId && featured.find(item => item.id === settings.essentialPackId && item.type === 'pack') && (() => {

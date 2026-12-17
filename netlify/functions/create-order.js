@@ -136,7 +136,7 @@ const firestoreRequest = async (path, accessToken, options = {}) => {
 const sendNotificationEmail = async ({ orderId, order, items, orderAccessToken }) => {
   const resendApiKey = process.env.RESEND_API_KEY;
   const adminEmail = process.env.ADMIN_EMAIL;
-  const fromEmail = process.env.FROM_EMAIL || 'Glow by Amal <onboarding@resend.dev>';
+  const fromEmail = process.env.FROM_EMAIL || 'MAVELIA <onboarding@resend.dev>';
   const siteUrl = (process.env.SITE_URL || process.env.URL || '').replace(/\/$/, '');
 
   if (!resendApiKey || !adminEmail || !siteUrl) {
@@ -157,7 +157,7 @@ const sendNotificationEmail = async ({ orderId, order, items, orderAccessToken }
     body: JSON.stringify({
       from: fromEmail,
       to: adminEmail,
-      subject: `Nouvelle commande Glow by Amal - ${order.total.toFixed(2)} DH`,
+      subject: `Nouvelle commande MAVÉLIA - ${order.total.toFixed(2)} DH`,
       html: `
         <div style="font-family:Arial,sans-serif;line-height:1.6;color:#3d2c28">
           <h2>Nouvelle commande</h2>

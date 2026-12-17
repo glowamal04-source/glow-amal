@@ -90,7 +90,7 @@ function ProductDetails() {
             )}
 
             <img
-              src={images[imageIndex] || 'https://via.placeholder.com/900x1100?text=Glow+by+Amal'}
+              src={images[imageIndex] || 'https://via.placeholder.com/900x1100?text=MAVÉLIA'}
               alt={product.title}
               className="product-details-main-image"
             />
